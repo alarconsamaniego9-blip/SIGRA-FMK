@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Normativo Interactivo — SIGRA-FMK</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95270870e7f74bf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crimson-institutional': '#B91C1C',
+        'navy-institutional': '#1E3A5F',
+        'gold-institutional': '#B38B14',
+        'gold-container': '#FFEFD2',
+        'on-gold-container': '#3E2E00',
+        'slate-dark': '#0D1C2F',
+        'slate-muted': '#3A485C',
+        'primary': '#B91C1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#690005',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#775A00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFD2',
+        'on-tertiary-container': '#3E2E00',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0D1C2F',
+        'on-surface-variant': '#3A485C',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0D1C2F',
+        'inverse-on-surface': '#F8FAFC',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#003916',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['36px', { lineHeight: '40px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '32px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Barra Lateral Institucional (Paridad con Portal del Karateca) -->
+    <aside class="lg:w-64 bg-secondary text-on-secondary flex flex-col justify-between shrink-0 lg:min-h-screen border-r border-outline-variant">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-surface p-gutter-xs shrink-0 border border-gold-institutional">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDITUsUzlAKvI4q2BJt-x3G_NNJJ1LcmE2dEjW30gaWozxndPjmpfsIxjIkZr5a49uxtLoVGHRxWy6GMcrSzuMLOSEXS5a331BN5QqchWsyo_lTaZo9vpPpbUgzQ23VyfXfVedB8_Z-6vqHU9NNj5M5yFfsqAPcGEQSEG0nUZ9ZIHvAIryyFZpltejWc3kx_GODyFUblaJCaxiE0lA2AlxZwGJM_xGJQMfyj4cmPBxr3LkcXA" alt="Escudo FMK" class="w-full h-full object-contain" data-stitch-original-src="b8e9c28571ab7995===../../images/fmk_escudo.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-secondary" data-design-text-token="title-lg">SIGRA-FMK</span>
+            <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Portal del Karateca</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú principal del karateca" class="flex flex-col gap-gutter-xs">
+          <a href="#inicio" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="#nueva-solicitud" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment_add</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Nueva Solicitud de Examen</span>
+          </a>
+          <a href="#curriculum" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">badge</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Mi Currículum y Licencias</span>
+          </a>
+          <a href="#catalogo" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Catálogo Técnico de Estilos/Katas</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-on-secondary/20 flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-gold-container text-on-gold-container flex items-center justify-center font-headline text-label-lg shrink-0">
+          CM
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-body text-label-lg text-on-secondary" data-design-text-token="label-lg">Carlos Mendoza Ruiz</span>
+          <span class="font-mono text-body-sm text-secondary-container tabular-nums" data-design-text-token="body-sm">FMK-28-04192 · 1.er Dan</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-6xl">
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Normativa Técnica Oficial FMK / RFEK</span>
+          <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Catálogo Normativo Interactivo</h1>
+        </div>
+
+        <!-- Selector de Grado -->
+        <div role="tablist" aria-label="Grado de examen" class="inline-flex bg-surface border border-outline-variant rounded p-gutter-xs gap-gutter-xs">
+          <button type="button" onclick="selectGrade(&#39;1.er Dan&#39;, this)" class="grade-tab px-gutter-md py-gutter-xs rounded-sm font-body text-label-md text-on-surface-variant hover:text-on-surface">1.er Dan</button>
+          <button type="button" onclick="selectGrade(&#39;2.º Dan&#39;, this)" class="grade-tab px-gutter-md py-gutter-xs rounded-sm font-body text-label-md bg-secondary text-on-secondary">2.º Dan</button>
+          <button type="button" onclick="selectGrade(&#39;3.er Dan&#39;, this)" class="grade-tab px-gutter-md py-gutter-xs rounded-sm font-body text-label-md text-on-surface-variant hover:text-on-surface">3.er Dan</button>
+        </div>
+      </header>
+
+      <!-- Explorador Visual de los 9 Estilos Reconocidos -->
+      <section aria-labelledby="styles-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="styles-heading" class="font-headline text-title-lg text-on-surface">Los 9 Estilos de Karate Reconocidos</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-sm" id="styles-grid">
+          <button type="button" onclick="selectStyle(&#39;Shotokan&#39;, this)" class="style-card text-left p-gutter-md rounded-md border-2 border-primary bg-surface shadow-sm flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-primary">Shotokan</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Gichin Funakoshi</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Shito-Ryu&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Shito-Ryu</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Kenwa Mabuni</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Goju-Ryu&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Goju-Ryu</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Chojun Miyagi</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Wado-Ryu&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Wado-Ryu</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Hironori Otsuka</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Kyokushinkai&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Kyokushinkai</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Masutatsu Oyama</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Shorin-Ryu&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Shorin-Ryu</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Choshin Chibana</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Uechi-Ryu&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Uechi-Ryu</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Kanbun Uechi</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Kenpo Karate&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Kenpo Karate</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Tradición Kenpo</span>
+          </button>
+          <button type="button" onclick="selectStyle(&#39;Koshiki&#39;, this)" class="style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface">Koshiki</span>
+            <span class="font-body text-body-sm text-on-surface-variant">Masayuki Hisataka</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Detalle Técnico: Katas Recomendados, Técnicas y Temario Teórico -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <article class="lg:col-span-7 bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+            <h2 id="detail-title" class="font-headline text-headline-md text-on-surface">Shotokan — Programa 2.º Dan</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-gold-container text-on-gold-container font-body text-label-sm">Normativa Vigente</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-body text-label-md text-secondary uppercase">Katas Recomendados</h3>
+            <div id="detail-katas" class="flex flex-wrap gap-gutter-sm">
+              <span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant font-body text-body-md text-on-surface">Bassai Sho</span>
+              <span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant font-body text-body-md text-on-surface">Kanku Sho</span>
+              <span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant font-body text-body-md text-on-surface">Jitte</span>
+              <span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant font-body text-body-md text-on-surface">Tekki Nidan</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-body text-label-md text-secondary uppercase">Técnicas Exigidas (Kihon / Kumite / Oyowaza)</h3>
+            <p id="detail-techniques" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Combinaciones de desplazamiento en Zenkutsu-dachi y Kokutsu-dachi con encadenamiento de Uchi-waza y Keri-waza, Jiyu Ippon Kumite a distancia media y aplicaciones Bunkai de kata superior.
+            </p>
+          </div>
+        </article>
+
+        <article class="lg:col-span-5 bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <header class="border-b border-outline-variant pb-gutter-sm flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">menu_book</span>
+            <h2 class="font-headline text-title-lg text-on-surface">Temario Teórico por Grado</h2>
+          </header>
+          <ul id="detail-syllabus" class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-secondary text-body-lg shrink-0" aria-hidden="true">check_small</span>
+              <span>Historia del estilo y evolución técnica en Okinawa y Japón.</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-secondary text-body-lg shrink-0" aria-hidden="true">check_small</span>
+              <span>Principios biomecánicos del Kime, centros de gravedad y respiración.</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-secondary text-body-lg shrink-0" aria-hidden="true">check_small</span>
+              <span>Reglamento oficial de arbitraje WKF / RFEK y protocolo de tribunal.</span>
+            </li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let currentStyle = 'Shotokan';
+    let currentGrade = '2.º Dan';
+
+    const styleData = {
+      'Shotokan': ['Bassai Sho', 'Kanku Sho', 'Jitte', 'Tekki Nidan'],
+      'Shito-Ryu': ['Matsumura Bassai', 'Seienchin', 'Nipaipo', 'Kosokun Sho'],
+      'Goju-Ryu': ['Saifa', 'Seiyunchin', 'Shisochin', 'Sanseiru'],
+      'Wado-Ryu': ['Kushanku', 'Naihanchi', 'Seishan', 'Chinto'],
+      'Kyokushinkai': ['Pinan Sono Yon', 'Yantsu', 'Tsuki no Kata', 'Gekisai Dai'],
+      'Shorin-Ryu': ['Passai Sho', 'Kusanku Sho', 'Chinto', 'Gojushiho'],
+      'Uechi-Ryu': ['Sanchin', 'Kanshiwa', 'Seichin', 'Seisan'],
+      'Kenpo Karate': ['Pinan Nidan', 'Naihanchi Shodan', 'Bassai Dai', 'Kanku'],
+      'Koshiki': ['Sanchin', 'Seisan', 'Kusanku', 'Chinto']
+    };
+
+    function selectStyle(style, btn) {
+      currentStyle = style;
+      document.querySelectorAll('.style-card').forEach(c => {
+        c.className = 'style-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-gutter-xs';
+        c.querySelector('span:first-child').className = 'font-headline text-title-md text-on-surface';
+      });
+      btn.className = 'style-card text-left p-gutter-md rounded-md border-2 border-primary bg-surface shadow-sm flex flex-col gap-gutter-xs';
+      btn.querySelector('span:first-child').className = 'font-headline text-title-md text-primary';
+      renderDetail();
+    }
+
+    function selectGrade(grade, btn) {
+      currentGrade = grade;
+      document.querySelectorAll('.grade-tab').forEach(t => {
+        t.className = 'grade-tab px-gutter-md py-gutter-xs rounded-sm font-body text-label-md text-on-surface-variant hover:text-on-surface';
+      });
+      btn.className = 'grade-tab px-gutter-md py-gutter-xs rounded-sm font-body text-label-md bg-secondary text-on-secondary';
+      renderDetail();
+    }
+
+    function renderDetail() {
+      document.getElementById('detail-title').textContent = currentStyle + ' — Programa ' + currentGrade;
+      const katas = styleData[currentStyle] || [];
+      document.getElementById('detail-katas').innerHTML = katas.map(k =>
+        '<span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low border border-outline-variant font-body text-body-md text-on-surface">' + k + '</span>'
+      ).join('');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal del Karateca — SIGRA-FMK</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95270870e7f74bf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crimson-institutional': '#B91C1C',
+        'navy-institutional': '#1E3A5F',
+        'gold-institutional': '#B38B14',
+        'gold-container': '#FFEFD2',
+        'on-gold-container': '#3E2E00',
+        'slate-dark': '#0D1C2F',
+        'slate-muted': '#3A485C',
+        'primary': '#B91C1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#690005',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#775A00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFD2',
+        'on-tertiary-container': '#3E2E00',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0D1C2F',
+        'on-surface-variant': '#3A485C',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0D1C2F',
+        'inverse-on-surface': '#F8FAFC',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#003916',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['36px', { lineHeight: '40px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '32px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Barra Lateral Institucional -->
+    <aside class="lg:w-64 bg-secondary text-on-secondary flex flex-col justify-between shrink-0 lg:min-h-screen border-r border-outline-variant">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-surface p-gutter-xs shrink-0 border border-gold-institutional">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDITUsUzlAKvI4q2BJt-x3G_NNJJ1LcmE2dEjW30gaWozxndPjmpfsIxjIkZr5a49uxtLoVGHRxWy6GMcrSzuMLOSEXS5a331BN5QqchWsyo_lTaZo9vpPpbUgzQ23VyfXfVedB8_Z-6vqHU9NNj5M5yFfsqAPcGEQSEG0nUZ9ZIHvAIryyFZpltejWc3kx_GODyFUblaJCaxiE0lA2AlxZwGJM_xGJQMfyj4cmPBxr3LkcXA" alt="Escudo FMK" class="w-full h-full object-contain" data-stitch-original-src="b8e9c28571ab7995===../../images/fmk_escudo.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-secondary" data-design-text-token="title-lg">SIGRA-FMK</span>
+            <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Portal del Karateca</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú principal del karateca" class="flex flex-col gap-gutter-xs">
+          <a href="#inicio" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="#nueva-solicitud" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment_add</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Nueva Solicitud de Examen</span>
+          </a>
+          <a href="#curriculum" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">badge</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Mi Currículum y Licencias</span>
+          </a>
+          <a href="#catalogo" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Catálogo Técnico de Estilos/Katas</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Perfil abajo -->
+      <div class="p-gutter-lg border-t border-on-secondary/20 flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-gold-container text-on-gold-container flex items-center justify-center font-headline text-label-lg shrink-0">
+          CM
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-body text-label-lg text-on-secondary" data-design-text-token="label-lg">Carlos Mendoza Ruiz</span>
+          <span class="font-mono text-body-sm text-secondary-container tabular-nums" data-design-text-token="body-sm">FMK-28-04192 · 1.er Dan</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-6xl">
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Convocatoria Diciembre 2026</span>
+          <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Solicitud de Examen de Grado</h1>
+        </div>
+        <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface border border-outline-variant">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">schedule</span>
+          <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">Cierre de inscripción: <strong>14/11/2026</strong></span>
+        </div>
+      </header>
+
+      <!-- Tarjetas KPI -->
+      <section aria-label="Indicadores del karateca" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-body text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Grado Actual</h2>
+            <span class="material-symbols-outlined text-gold-institutional" aria-hidden="true">military_tech</span>
+          </header>
+          <p class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Cinturón Negro 1.er Dan</p>
+          <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Homologado RFEK desde 14/06/2023</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-body text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Licencias Acumuladas</h2>
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">workspace_premium</span>
+          </header>
+          <p class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">7 Temporadas</p>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Ininterrumpidas (2020 – 2026)</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm shadow-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-body text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Estado del Expediente</h2>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">folder_open</span>
+          </header>
+          <div class="flex items-center gap-gutter-sm">
+            <span id="kpi-status-badge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-body text-label-sm" data-design-text-token="label-sm">BORRADOR_ACTIVO</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Club Karate Bushido Madrid</p>
+        </article>
+      </section>
+
+      <!-- Formulario Interactivo de Solicitud de Examen -->
+      <form id="exam-form" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start" onsubmit="event.preventDefault(); submitExamRequest();">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <!-- Validación Automática de Requisitos -->
+          <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Validación Automática de Requisitos</h2>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                <span>Apto para 2.º Dan</span>
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Edad Reglamentaria</span>
+                <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">24 años (Mín. 18)</span>
+                <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">Cumple requisito</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Permanencia en Grado</span>
+                <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">3 años, 6 meses</span>
+                <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">Mínimo 2 años cumplido</span>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Carencia de 90 días</span>
+                <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Sin intentos previos</span>
+                <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">Sin penalización activa</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Selección Técnica: Grado, Estilo y Katas -->
+          <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Datos Técnicos del Examen</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Grado al que Aspira</span>
+                <select id="target-grade" onchange="recalculateFee()" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+                  <option value="120">Cinturón Negro (1.er Dan) — 120,00 €</option>
+                  <option value="150" selected>Cinturón Negro 2.º Dan — 150,00 €</option>
+                  <option value="180">Cinturón Negro 3.er Dan — 180,00 €</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Estilo de Karate (9 Reconocidos)</span>
+                <select id="karate-style" onchange="updateRecommendedKatas()" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+                  <option value="Shotokan">Shotokan</option>
+                  <option value="Shito-Ryu">Shito-Ryu</option>
+                  <option value="Goju-Ryu">Goju-Ryu</option>
+                  <option value="Wado-Ryu">Wado-Ryu</option>
+                  <option value="Kyokushinkai">Kyokushinkai</option>
+                  <option value="Shorin-Ryu">Shorin-Ryu</option>
+                  <option value="Uechi-Ryu">Uechi-Ryu</option>
+                  <option value="Kenpo Karate">Kenpo Karate</option>
+                  <option value="Koshiki">Koshiki</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Katas Recomendados dinámicos -->
+            <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-md text-secondary" data-design-text-token="label-md">Katas Recomendados para el Estilo Seleccionado</span>
+              <div id="recommended-katas" class="flex flex-wrap gap-gutter-sm">
+                <span class="px-gutter-sm py-gutter-xs rounded bg-surface border border-outline-variant font-body text-body-sm text-on-surface">Bassai Sho</span>
+                <span class="px-gutter-sm py-gutter-xs rounded bg-surface border border-outline-variant font-body text-body-sm text-on-surface">Kanku Sho</span>
+                <span class="px-gutter-sm py-gutter-xs rounded bg-surface border border-outline-variant font-body text-body-sm text-on-surface">Jitte</span>
+                <span class="px-gutter-sm py-gutter-xs rounded bg-surface border border-outline-variant font-body text-body-sm text-on-surface">Tekki Nidan</span>
+              </div>
+            </div>
+
+            <!-- Ayudante (Uke) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Ayudante Designado (Uke)</span>
+                <input type="text" value="Javier Ortega Blanco" placeholder="Nombre completo del Uke" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Licencia FMK del Uke</span>
+                <input type="text" value="FMK-28-03810" placeholder="FMK-28-XXXXX" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-mono text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </label>
+            </div>
+          </section>
+
+          <!-- Carga de Documentos -->
+          <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Documentación Obligatoria y Opcional</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-sm bg-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-success" aria-hidden="true">task</span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">DNI / NIE en vigor</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">dni_mendoza_2026.pdf</span>
+                  </div>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Cargado</span>
+              </div>
+
+              <div class="border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-sm bg-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-success" aria-hidden="true">task</span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Licencia Federativa</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">licencia_fmk_2026.pdf</span>
+                  </div>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Cargado</span>
+              </div>
+
+              <div class="border border-dashed border-outline rounded p-gutter-md flex items-center justify-between gap-gutter-sm bg-surface">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary" aria-hidden="true">upload_file</span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Justificante de Pago</span>
+                    <span id="doc-pago-status" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pendiente de adjuntar (PDF/JPG)</span>
+                  </div>
+                </div>
+                <button type="button" onclick="markDocUploaded(&#39;doc-pago-status&#39;, this)" class="px-gutter-sm py-gutter-xs rounded border border-outline-variant bg-surface-container-low font-body text-label-sm text-on-surface hover:bg-surface-container">Adjuntar</button>
+              </div>
+
+              <div class="border border-dashed border-outline rounded p-gutter-md flex items-center justify-between gap-gutter-sm bg-surface">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">medical_information</span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Dispensa Médica</span>
+                    <span id="doc-med-status" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Opcional (solo lesión acreditada)</span>
+                  </div>
+                </div>
+                <button type="button" onclick="markDocUploaded(&#39;doc-med-status&#39;, this)" class="px-gutter-sm py-gutter-xs rounded border border-outline-variant bg-surface-container-low font-body text-label-sm text-on-surface hover:bg-surface-container">Adjuntar</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Columna Derecha: Cálculo Automático de Cuota y Envío -->
+        <aside class="lg:col-span-4 bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Cálculo Automático de Cuota</h2>
+
+          <fieldset class="flex flex-col gap-gutter-sm">
+            <legend class="font-body text-label-md text-on-surface-variant mb-gutter-xs">Bonificación / Descuento Aplicable</legend>
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded border border-outline-variant cursor-pointer hover:bg-surface-container-low">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="discount" value="0" checked onchange="recalculateFee()" class="text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Tarifa General (0%)</span>
+              </span>
+              <span class="font-mono text-body-sm text-on-surface-variant">0%</span>
+            </label>
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded border border-outline-variant cursor-pointer hover:bg-surface-container-low">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="discount" value="50" onchange="recalculateFee()" class="text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Deportista DAN / Club (50%)</span>
+              </span>
+              <span class="font-mono text-body-sm text-secondary font-bold">-50%</span>
+            </label>
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded border border-outline-variant cursor-pointer hover:bg-surface-container-low">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="discount" value="100" onchange="recalculateFee()" class="text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Exención Normativa (100%)</span>
+              </span>
+              <span class="font-mono text-body-sm text-success font-bold">-100%</span>
+            </label>
+          </fieldset>
+
+          <div class="border-t border-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Tasa base de examen</span>
+              <span id="fee-base" class="font-mono text-body-md text-on-surface tabular-nums">150,00 €</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Descuento aplicado</span>
+              <span id="fee-discount" class="font-mono text-body-md text-success tabular-nums">0,00 €</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Total a Abonar</span>
+              <span id="fee-total" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">150,00 €</span>
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Enviar Solicitud a Aval</span>
+          </button>
+
+          <div id="submit-confirmation" hidden role="status" class="rounded bg-success-container text-on-success-container p-gutter-md font-body text-body-sm">
+            Solicitud enviada al Entrenador Nacional para firma de aval digital. Estado actualizado a PENDIENTE_AVAL_ENTRENADOR.
+          </div>
+        </aside>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    const katasByStyle = {
+      'Shotokan': ['Bassai Sho', 'Kanku Sho', 'Jitte', 'Tekki Nidan'],
+      'Shito-Ryu': ['Matsumura Bassai', 'Seienchin', 'Nipaipo', 'Kosokun Sho'],
+      'Goju-Ryu': ['Saifa', 'Seiyunchin', 'Shisochin', 'Sanseiru'],
+      'Wado-Ryu': ['Kushanku', 'Naihanchi', 'Seishan', 'Chinto'],
+      'Kyokushinkai': ['Pinan Sono Yon', 'Yantsu', 'Tsuki no Kata', 'Gekisai Dai'],
+      'Shorin-Ryu': ['Passai Sho', 'Kusanku Sho', 'Chinto', 'Gojushiho'],
+      'Uechi-Ryu': ['Sanchin', 'Kanshiwa', 'Seichin', 'Seisan'],
+      'Kenpo Karate': ['Pinan Nidan', 'Naihanchi Shodan', 'Bassai Dai', 'Kanku'],
+      'Koshiki': ['Sanchin', 'Seisan', 'Kusanku', 'Chinto']
+    };
+
+    function updateRecommendedKatas() {
+      const style = document.getElementById('karate-style').value;
+      const container = document.getElementById('recommended-katas');
+      const katas = katasByStyle[style] || [];
+      container.innerHTML = katas.map(k =>
+        '<span class="px-gutter-sm py-gutter-xs rounded bg-surface border border-outline-variant font-body text-body-sm text-on-surface">' + k + '</span>'
+      ).join('');
+    }
+
+    function recalculateFee() {
+      const base = parseFloat(document.getElementById('target-grade').value);
+      const discPct = parseFloat(document.querySelector('input[name="discount"]:checked').value);
+      const discAmount = base * (discPct / 100);
+      const total = base - discAmount;
+      const fmt = (n) => n.toFixed(2).replace('.', ',') + ' €';
+      document.getElementById('fee-base').textContent = fmt(base);
+      document.getElementById('fee-discount').textContent = '-' + fmt(discAmount);
+      document.getElementById('fee-total').textContent = fmt(total);
+    }
+
+    function markDocUploaded(statusId, btn) {
+      document.getElementById(statusId).textContent = 'archivo_verificado_2026.pdf';
+      btn.textContent = 'Cargado';
+      btn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm';
+    }
+
+    function submitExamRequest() {
+      document.getElementById('kpi-status-badge').textContent = 'PENDIENTE_AVAL_ENTRENADOR';
+      document.getElementById('kpi-status-badge').className = 'inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm';
+      document.getElementById('submit-confirmation').hidden = false;
+    }
+  </script>
+
+
+</body></html>

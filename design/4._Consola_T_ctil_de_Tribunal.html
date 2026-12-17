@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consola Táctil de Tribunal en Sala — SIGRA-FMK</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95270870e7f74bf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crimson-institutional': '#B91C1C',
+        'navy-institutional': '#1E3A5F',
+        'gold-institutional': '#B38B14',
+        'gold-container': '#FFEFD2',
+        'on-gold-container': '#3E2E00',
+        'slate-dark': '#0D1C2F',
+        'slate-muted': '#3A485C',
+        'primary': '#B91C1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#690005',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#775A00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFD2',
+        'on-tertiary-container': '#3E2E00',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0D1C2F',
+        'on-surface-variant': '#3A485C',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0D1C2F',
+        'inverse-on-surface': '#F8FAFC',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#003916',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['36px', { lineHeight: '40px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '32px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col gap-gutter-md p-gutter-lg max-w-4xl mx-auto">
+    <!-- Aviso Obligatorio de Prohibición de Grabación -->
+    <div role="alert" class="rounded-md bg-primary text-on-primary px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md shadow-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">videocam_off</span>
+        <span class="font-headline text-label-lg uppercase tracking-wide">Prohibida la grabación de audio o vídeo en sala</span>
+      </div>
+      <span class="font-mono text-body-sm bg-on-primary/15 px-gutter-sm py-gutter-xs rounded">SALA OFICIAL FMK</span>
+    </div>
+
+    <!-- Cabecera de Tribunal y Aspirante -->
+    <header class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md shadow-sm">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-12 h-12 rounded bg-surface p-gutter-xs border border-gold-institutional shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDITUsUzlAKvI4q2BJt-x3G_NNJJ1LcmE2dEjW30gaWozxndPjmpfsIxjIkZr5a49uxtLoVGHRxWy6GMcrSzuMLOSEXS5a331BN5QqchWsyo_lTaZo9vpPpbUgzQ23VyfXfVedB8_Z-6vqHU9NNj5M5yFfsqAPcGEQSEG0nUZ9ZIHvAIryyFZpltejWc3kx_GODyFUblaJCaxiE0lA2AlxZwGJM_xGJQMfyj4cmPBxr3LkcXA" alt="Escudo FMK" class="w-full h-full object-contain" data-stitch-original-src="b8e9c28571ab7995===../../images/fmk_escudo.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm flex-wrap">
+            <span class="px-gutter-sm py-gutter-xs rounded bg-secondary text-on-secondary font-body text-label-sm">Tatami 2 · Tribunal B</span>
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">EXP-2026-0814</span>
+          </div>
+          <h1 class="font-headline text-headline-md text-on-surface">Carlos Mendoza Ruiz — Aspira a 2.º Dan</h1>
+          <p class="font-body text-body-sm text-on-surface-variant">Estilo: Shotokan · Uke: Javier Ortega Blanco (FMK-28-03810)</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Cronómetro Integrado Táctil -->
+    <section aria-label="Cronómetro de examen" class="bg-secondary text-on-secondary rounded-md p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-lg shadow-sm">
+      <div class="flex flex-col items-center sm:items-start gap-gutter-xs">
+        <span class="font-body text-label-md text-gold-container uppercase tracking-wider">Cronómetro Oficial de Sala</span>
+        <div id="timer-display" class="font-mono text-mono-lg text-on-secondary tabular-nums">02:00</div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+        <button type="button" onclick="setTimer(120)" class="min-h-[48px] px-gutter-md rounded bg-on-secondary/15 hover:bg-on-secondary/25 font-mono text-label-lg text-on-secondary transition-colors duration-state-change">2m 00s</button>
+        <button type="button" onclick="setTimer(90)" class="min-h-[48px] px-gutter-md rounded bg-on-secondary/15 hover:bg-on-secondary/25 font-mono text-label-lg text-on-secondary transition-colors duration-state-change">1m 30s</button>
+        <button type="button" onclick="setTimer(30)" class="min-h-[48px] px-gutter-md rounded bg-on-secondary/15 hover:bg-on-secondary/25 font-mono text-label-lg text-on-secondary transition-colors duration-state-change">30s</button>
+        <button id="timer-toggle-btn" type="button" onclick="toggleTimer()" class="min-h-[48px] px-gutter-lg rounded bg-primary text-on-primary font-body text-label-lg inline-flex items-center gap-gutter-xs hover:bg-on-primary-container">
+          <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+          <span>Iniciar</span>
+        </button>
+        <button type="button" onclick="resetTimer()" aria-label="Reiniciar cronómetro" class="min-h-[48px] min-w-[48px] rounded border border-on-secondary/30 text-on-secondary inline-flex items-center justify-center hover:bg-on-secondary/10">
+          <span class="material-symbols-outlined" aria-hidden="true">replay</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Evaluación por Bloques -->
+    <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-body text-label-md text-secondary uppercase">Bloque Común</span>
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-sm">
+          <button type="button" onclick="selectBlock(&#39;Kihon&#39;, this)" class="block-btn min-h-[48px] px-gutter-sm rounded bg-secondary text-on-secondary font-body text-label-lg">Kihon</button>
+          <button type="button" onclick="selectBlock(&#39;Kata&#39;, this)" class="block-btn min-h-[48px] px-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Kata</button>
+          <button type="button" onclick="selectBlock(&#39;Kihon Kumite&#39;, this)" class="block-btn min-h-[48px] px-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Kihon Kumite</button>
+          <button type="button" onclick="selectBlock(&#39;Oyowaza&#39;, this)" class="block-btn min-h-[48px] px-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Oyowaza</button>
+          <button type="button" onclick="selectBlock(&#39;Temario&#39;, this)" class="block-btn min-h-[48px] px-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Temario</button>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+        <span class="font-body text-label-md text-primary uppercase">Bloque Específico</span>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+          <button type="button" onclick="selectBlock(&#39;Vía Kumite&#39;, this)" class="block-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Vía Kumite</button>
+          <button type="button" onclick="selectBlock(&#39;Vía Campeonatos&#39;, this)" class="block-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Vía Campeonatos</button>
+          <button type="button" onclick="selectBlock(&#39;Vía Técnica&#39;, this)" class="block-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container">Vía Técnica</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rúbrica de Criterios de Valoración -->
+    <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-title-lg text-on-surface">Rúbrica de Valoración — <span id="active-block-title" class="text-primary">Kihon</span></h2>
+        <span class="font-body text-body-sm text-on-surface-variant">Toque para calificar cada criterio</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="p-gutter-md rounded border border-outline-variant bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <span class="font-body text-title-md text-on-surface">1. Kime, potencia y control de impacto</span>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Insuf.</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded bg-secondary text-on-secondary font-body text-label-md">Adecuado</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Sobres.</button>
+          </div>
+        </div>
+
+        <div class="p-gutter-md rounded border border-outline-variant bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <span class="font-body text-title-md text-on-surface">2. Precisión técnica y posiciones (Dachi)</span>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Insuf.</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Adecuado</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded bg-secondary text-on-secondary font-body text-label-md">Sobres.</button>
+          </div>
+        </div>
+
+        <div class="p-gutter-md rounded border border-outline-variant bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <span class="font-body text-title-md text-on-surface">3. Ritmo, respiración y Zanshin</span>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Insuf.</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded bg-secondary text-on-secondary font-body text-label-md">Adecuado</button>
+            <button type="button" onclick="scoreCriterion(this)" class="crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md">Sobres.</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Votación APTO / NO APTO y Emisión de Acta Oficial -->
+    <section class="bg-surface border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <button type="button" onclick="castVote(&#39;APTO&#39;)" class="min-h-[64px] rounded-md bg-success text-on-success font-headline text-headline-md inline-flex items-center justify-center gap-gutter-sm hover:opacity-95 active:scale-[0.99]">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+          <span>APTO</span>
+        </button>
+        <button type="button" onclick="castVote(&#39;NO APTO&#39;)" class="min-h-[64px] rounded-md bg-primary text-on-primary font-headline text-headline-md inline-flex items-center justify-center gap-gutter-sm hover:bg-on-primary-container active:scale-[0.99]">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cancel</span>
+          <span>NO APTO</span>
+        </button>
+      </div>
+
+      <div id="acta-oficial" hidden class="border border-gold-institutional bg-gold-container/40 rounded-md p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-on-gold-container uppercase">Acta Oficial Emitida</span>
+          <h3 id="acta-verdict" class="font-headline text-title-lg text-on-surface">Calificación: APTO — 2.º Dan Shotokan</h3>
+          <p class="font-mono text-mono-md text-on-surface-variant">Código CSV: CSV-FMK-2026-8841-9A2F</p>
+        </div>
+        <!-- QR de Verificación Oficial -->
+        <div class="bg-surface p-gutter-sm rounded border border-outline-variant shrink-0 flex flex-col items-center gap-gutter-xs">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" aria-label="Código QR de Acta Oficial">
+            <rect x="2" y="2" width="7" height="7" stroke="#0D1C2F" stroke-width="2"></rect>
+            <rect x="4.5" y="4.5" width="2" height="2" fill="#0D1C2F"></rect>
+            <rect x="15" y="2" width="7" height="7" stroke="#0D1C2F" stroke-width="2"></rect>
+            <rect x="17.5" y="4.5" width="2" height="2" fill="#0D1C2F"></rect>
+            <rect x="2" y="15" width="7" height="7" stroke="#0D1C2F" stroke-width="2"></rect>
+            <rect x="4.5" y="17.5" width="2" height="2" fill="#0D1C2F"></rect>
+            <rect x="11" y="11" width="3" height="3" fill="#B91C1C"></rect>
+            <rect x="15" y="15" width="3" height="3" fill="#0D1C2F"></rect>
+            <rect x="19" y="19" width="3" height="3" fill="#0D1C2F"></rect>
+            <rect x="15" y="19" width="2" height="3" fill="#0D1C2F"></rect>
+            <rect x="19" y="14" width="3" height="2" fill="#0D1C2F"></rect>
+          </svg>
+          <span class="font-mono text-body-sm text-on-surface-variant">QR CSV</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let secondsLeft = 120;
+    let initialSeconds = 120;
+    let timerInterval = null;
+
+    function renderTimer() {
+      const m = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+      const s = String(secondsLeft % 60).padStart(2, '0');
+      document.getElementById('timer-display').textContent = m + ':' + s;
+    }
+
+    function setTimer(secs) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+      secondsLeft = secs;
+      initialSeconds = secs;
+      renderTimer();
+      document.getElementById('timer-toggle-btn').innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">play_arrow</span><span>Iniciar</span>';
+    }
+
+    function toggleTimer() {
+      const btn = document.getElementById('timer-toggle-btn');
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        btn.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">play_arrow</span><span>Reanudar</span>';
+      } else {
+        btn.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">pause</span><span>Pausar</span>';
+        timerInterval = setInterval(() => {
+          if (secondsLeft > 0) {
+            secondsLeft--;
+            renderTimer();
+          } else {
+            clearInterval(timerInterval);
+            timerInterval = null;
+          }
+        }, 1000);
+      }
+    }
+
+    function resetTimer() {
+      setTimer(initialSeconds);
+    }
+
+    function selectBlock(name, btn) {
+      document.querySelectorAll('.block-btn').forEach(b => {
+        b.className = 'block-btn min-h-[48px] px-gutter-sm rounded border border-outline-variant bg-surface-container-low text-on-surface font-body text-label-lg hover:bg-surface-container';
+      });
+      btn.className = 'block-btn min-h-[48px] px-gutter-sm rounded bg-secondary text-on-secondary font-body text-label-lg';
+      document.getElementById('active-block-title').textContent = name;
+    }
+
+    function scoreCriterion(btn) {
+      const group = btn.parentElement;
+      group.querySelectorAll('.crit-btn').forEach(b => {
+        b.className = 'crit-btn min-h-[48px] px-gutter-md rounded border border-outline-variant bg-surface font-body text-label-md';
+      });
+      btn.className = 'crit-btn min-h-[48px] px-gutter-md rounded bg-secondary text-on-secondary font-body text-label-md';
+    }
+
+    function castVote(verdict) {
+      document.getElementById('acta-verdict').textContent = 'Calificación: ' + verdict + ' — 2.º Dan Shotokan';
+      document.getElementById('acta-oficial').hidden = false;
+    }
+  </script>
+
+
+</body></html>

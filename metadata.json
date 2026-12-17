@@ -1,0 +1,6 @@
+{
+  "name": "SIGRA-FMK — Sistema Integral de Gestión de Grados",
+  "description": "Sistema Integral de Gestión de Grados de la Federación Madrileña de Karate y D.A. Acceso federativo, Portal del Karateca, Bandeja de Avales, Consola Táctil de Tribunal y Catálogo Normativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bandeja de Avales y Gestión de Convocatorias — SIGRA-FMK</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95270870e7f74bf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crimson-institutional': '#B91C1C',
+        'navy-institutional': '#1E3A5F',
+        'gold-institutional': '#B38B14',
+        'gold-container': '#FFEFD2',
+        'on-gold-container': '#3E2E00',
+        'slate-dark': '#0D1C2F',
+        'slate-muted': '#3A485C',
+        'primary': '#B91C1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#690005',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#775A00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFD2',
+        'on-tertiary-container': '#3E2E00',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0D1C2F',
+        'on-surface-variant': '#3A485C',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0D1C2F',
+        'inverse-on-surface': '#F8FAFC',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#003916',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['36px', { lineHeight: '40px', fontWeight: '700' }],
+        'mono-lg-mobile': ['28px', { lineHeight: '32px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Barra Lateral Institucional -->
+    <aside class="lg:w-64 bg-secondary text-on-secondary flex flex-col justify-between shrink-0 lg:min-h-screen border-r border-outline-variant">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-surface p-gutter-xs shrink-0 border border-gold-institutional">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDITUsUzlAKvI4q2BJt-x3G_NNJJ1LcmE2dEjW30gaWozxndPjmpfsIxjIkZr5a49uxtLoVGHRxWy6GMcrSzuMLOSEXS5a331BN5QqchWsyo_lTaZo9vpPpbUgzQ23VyfXfVedB8_Z-6vqHU9NNj5M5yFfsqAPcGEQSEG0nUZ9ZIHvAIryyFZpltejWc3kx_GODyFUblaJCaxiE0lA2AlxZwGJM_xGJQMfyj4cmPBxr3LkcXA" alt="Escudo FMK" class="w-full h-full object-contain" data-stitch-original-src="b8e9c28571ab7995===../../images/fmk_escudo.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-secondary" data-design-text-token="title-lg">SIGRA-FMK</span>
+            <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Departamento de Grados</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menú de gestión" class="flex flex-col gap-gutter-xs">
+          <a href="#avales" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary text-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Bandeja de Avales</span>
+          </a>
+          <a href="#convocatorias" onclick="event.preventDefault(); openConvocatoriaModal();" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Convocatorias</span>
+          </a>
+          <a href="#actas" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-secondary-container hover:bg-on-secondary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">gavel</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Tribunales y Actas</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-on-secondary/20 flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-gold-container text-on-gold-container flex items-center justify-center font-headline text-label-lg shrink-0">
+          ML
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-body text-label-lg text-on-secondary" data-design-text-token="label-lg">M.ª Luisa Serrano</span>
+          <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Entrenador N. / Dpto. Grados</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-6xl">
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Gestión de Expedientes y Convocatorias</span>
+          <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Bandeja de Avales del Entrenador</h1>
+        </div>
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="openConvocatoriaModal()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded bg-secondary text-on-secondary font-body text-label-lg transition-colors duration-state-change hover:bg-on-secondary-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-lg">Crear Convocatoria</span>
+        </button>
+      </header>
+
+      <!-- Barra de Filtros por Estado -->
+      <section aria-label="Filtros de expedientes" class="bg-surface border border-outline-variant rounded-md p-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-md shadow-sm">
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar por estado">
+          <button type="button" onclick="filterTable(&#39;ALL&#39;, this)" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-body text-label-md">Todos (5)</button>
+          <button type="button" onclick="filterTable(&#39;PENDIENTE_AVAL_ENTRENADOR&#39;, this)" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-body text-label-md hover:bg-surface-container-high">PENDIENTE_AVAL_ENTRENADOR</button>
+          <button type="button" onclick="filterTable(&#39;ADMITIDO&#39;, this)" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-body text-label-md hover:bg-surface-container-high">ADMITIDO</button>
+          <button type="button" onclick="filterTable(&#39;SUBSANACION_REQUERIDA&#39;, this)" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-body text-label-md hover:bg-surface-container-high">SUBSANACION_REQUERIDA</button>
+          <button type="button" onclick="filterTable(&#39;EXCLUIDO_AUTOMATICO&#39;, this)" class="filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-body text-label-md hover:bg-surface-container-high">EXCLUIDO_AUTOMATICO</button>
+        </div>
+      </section>
+
+      <!-- Tabla de Expedientes -->
+      <!-- COMPONENT: table-interactive -->
+      <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface border border-outline-variant rounded-md overflow-x-auto shadow-sm">
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-surface-container-low border-b border-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-on-surface-variant">Expediente</th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-on-surface-variant">Aspirante / Club</th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-on-surface-variant">Grado / Estilo</th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-on-surface-variant">Estado Normativo</th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-on-surface-variant text-right">Acción / Aval Digital</th>
+            </tr>
+          </thead>
+          <tbody id="expedientes-body" class="divide-y divide-outline-variant">
+            <tr data-status="PENDIENTE_AVAL_ENTRENADOR" class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">EXP-2026-0814</td>
+              <td class="px-gutter-md py-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-on-surface">Carlos Mendoza Ruiz</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Club Karate Bushido Madrid</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="font-body text-body-md text-on-surface">2.º Dan · Shotokan</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">PENDIENTE_AVAL_ENTRENADOR</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <button type="button" onclick="signHash(this, &#39;EXP-2026-0814&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-primary text-on-primary font-body text-label-md hover:bg-on-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">verified</span>
+                  <span>Firmar Aval Digital (Hash)</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr data-status="PENDIENTE_AVAL_ENTRENADOR" class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">EXP-2026-0819</td>
+              <td class="px-gutter-md py-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-on-surface">Lucía Fernández Vega</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Dojo Okinawa Alcobendas</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="font-body text-body-md text-on-surface">1.er Dan · Shito-Ryu</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">PENDIENTE_AVAL_ENTRENADOR</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <button type="button" onclick="signHash(this, &#39;EXP-2026-0819&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-primary text-on-primary font-body text-label-md hover:bg-on-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">verified</span>
+                  <span>Firmar Aval Digital (Hash)</span>
+                </button>
+              </td>
+            </tr>
+
+            <tr data-status="ADMITIDO" class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">EXP-2026-0792</td>
+              <td class="px-gutter-md py-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-on-surface">Álvaro Domínguez Gil</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">CDE Karate Pozuelo</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="font-body text-body-md text-on-surface">3.er Dan · Goju-Ryu</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">ADMITIDO</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <span class="font-mono text-body-sm text-on-surface-variant">SHA256: 9f4a...c81e</span>
+              </td>
+            </tr>
+
+            <tr data-status="SUBSANACION_REQUERIDA" class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">EXP-2026-0805</td>
+              <td class="px-gutter-md py-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-on-surface">Beatriz Romero Sanz</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Club Deportivo Leganés</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="font-body text-body-md text-on-surface">1.er Dan · Wado-Ryu</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-body text-label-sm">SUBSANACION_REQUERIDA</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <span class="font-body text-body-sm text-on-surface-variant">Falta justificante de tasa</span>
+              </td>
+            </tr>
+
+            <tr data-status="EXCLUIDO_AUTOMATICO" class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">EXP-2026-0788</td>
+              <td class="px-gutter-md py-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-on-surface">Diego Navarro León</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Escuela Karate Getafe</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="font-body text-body-md text-on-surface">2.º Dan · Kyokushinkai</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container font-body text-label-sm">EXCLUIDO_AUTOMATICO</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <span class="font-body text-body-sm text-error">Carencia &lt; 90 días</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Notificación de Firma Digital -->
+      <div id="hash-toast" hidden role="status" class="rounded border border-success bg-success-container text-on-success-container p-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined shrink-0" aria-hidden="true">verified</span>
+          <span id="hash-toast-text" class="font-body text-body-md"></span>
+        </div>
+        <button type="button" onclick="this.parentElement.hidden=true" class="text-on-success-container font-body text-label-md underline">Cerrar</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal Crear Convocatoria -->
+  <div id="modal-convocatoria" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-gutter-md">
+    <div class="bg-surface border border-outline-variant rounded-md w-full max-w-lg p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+      <header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+        <h2 id="modal-title" class="font-headline text-headline-md text-on-surface">Crear Nueva Convocatoria</h2>
+        <button type="button" onclick="closeConvocatoriaModal()" aria-label="Cerrar modal" class="p-gutter-xs rounded hover:bg-surface-container-low text-on-surface-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <form class="flex flex-col gap-gutter-md" onsubmit="event.preventDefault(); saveConvocatoria();">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-on-surface">Título Oficial de la Convocatoria</span>
+          <input type="text" required value="Convocatoria Primavera 2027 — Cinturón Negro a 3.er Dan" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-on-surface">Fecha y Hora del Examen (Selector Combinado)</span>
+          <input id="exam-datetime" type="datetime-local" required value="2027-06-19T09:30" onchange="computeClosingDate()" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-mono text-body-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary">
+        </label>
+
+        <div class="bg-secondary-container border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-on-secondary-container">Cierre Automático de Inscripciones</span>
+            <span class="font-body text-body-sm text-on-secondary-container">Regla normativa: 35 días naturales antes del examen</span>
+          </div>
+          <span id="closing-date-output" class="font-mono text-title-md text-secondary font-bold tabular-nums">15/05/2027</span>
+        </div>
+
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <button type="button" onclick="closeConvocatoriaModal()" class="px-gutter-md py-gutter-sm rounded border border-outline-variant bg-surface text-on-surface font-body text-label-lg hover:bg-surface-container-low">Cancelar</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-body text-label-lg hover:bg-on-primary-container">Publicar Convocatoria</button>
+        </footer>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function filterTable(status, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.className = 'filter-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-body text-label-md hover:bg-surface-container-high';
+      });
+      btn.className = 'filter-btn px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-body text-label-md';
+
+      document.querySelectorAll('#expedientes-body tr').forEach(row => {
+        row.hidden = status !== 'ALL' && row.getAttribute('data-status') !== status;
+      });
+    }
+
+    function signHash(btn, expId) {
+      const row = btn.closest('tr');
+      const badge = row.querySelector('.status-badge');
+      const hash = 'SHA256: ' + Math.random().toString(16).substring(2, 6) + '...' + Math.random().toString(16).substring(2, 6);
+      row.setAttribute('data-status', 'ADMITIDO');
+      badge.textContent = 'ADMITIDO';
+      badge.className = 'status-badge inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm';
+      btn.outerHTML = '<span class="font-mono text-body-sm text-on-surface-variant">' + hash + '</span>';
+
+      const toast = document.getElementById('hash-toast');
+      document.getElementById('hash-toast-text').textContent = 'Aval digital firmado para ' + expId + ' (' + hash + '). Expediente admitido a examen.';
+      toast.hidden = false;
+    }
+
+    function openConvocatoriaModal() {
+      computeClosingDate();
+      document.getElementById('modal-convocatoria').hidden = false;
+    }
+
+    function closeConvocatoriaModal() {
+      document.getElementById('modal-convocatoria').hidden = true;
+    }
+
+    function computeClosingDate() {
+      const val = document.getElementById('exam-datetime').value;
+      if (!val) return;
+      const d = new Date(val);
+      d.setDate(d.getDate() - 35);
+      const dd = String(d.getDate()).padStart(2, '0');
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      const yyyy = d.getFullYear();
+      document.getElementById('closing-date-output').textContent = dd + '/' + mm + '/' + yyyy;
+    }
+
+    function saveConvocatoria() {
+      closeConvocatoriaModal();
+      const toast = document.getElementById('hash-toast');
+      document.getElementById('hash-toast-text').textContent = 'Convocatoria publicada. Cierre automático fijado 35 días antes (' + document.getElementById('closing-date-output').textContent + ').';
+      toast.hidden = false;
+    }
+  </script>
+
+
+</body></html>
